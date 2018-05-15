@@ -11,7 +11,7 @@ our game is a side scroller based off of the popular game mario.There are three 
 
 # Who is it for
 
-Grade 6 class at St.Martins 
+Grade 6 class at St.Martin Catholic School 
 
 # Group Members
 
